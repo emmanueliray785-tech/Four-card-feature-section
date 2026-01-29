@@ -1,0 +1,134 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 15px;
+}
+
+.card p {
+  color: hsl(234, 12%, 34%);
+  margin: 15px 0px 0px 0px;
+}
+
+.card2 {
+  padding: 10px 10px 0px 20px;
+  width: 300px;
+  height: 200px;
+  background-color: hsl(0, 0%, 100%);
+  border-top: 5px solid hsl(180, 62%, 55%);
+  border-radius: 5px;
+  box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.icon {
+  margin: 20px 0px 0px 200px;
+}
+
+.team {
+  padding: 10px 10px 0px 20px;
+  width: 300px;
+  height: 200px;
+  background-color: hsl(0, 0%, 100%);
+  border-top: 5px solid hsl(0, 78%, 62%);
+  border-radius: 5px;
+  box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.Karma {
+  padding: 10px 10px 0px 20px;
+  width: 300px;
+  height: 200px;
+  background-color: hsl(0, 0%, 100%);
+  border-top: 5px solid hsl(34, 97%, 64%);
+  border-radius: 5px;
+  box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.Calculator {
+  padding: 10px 10px 0px 20px;
+  width: 300px;
+  height: 200px;
+  background-color: hsl(0, 0%, 100%);
+  border-top: 5px solid hsl(212, 86%, 64%);
+  border-radius: 5px;
+  box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.icon2 {
+  margin: 20px 0px 0px 200px;
+}
+
+.icon3 {
+  margin: 20px 0px 0px 200px;
+}
+
+.icon4 {
+  margin: 20px 0px 0px 200px;
+}
+
+.tik {
+  display: flex;
+}
+
+.Karma {
+  margin: 20px 0px 0px 0px;
+}
+
+.Calculator {
+  margin: 155px 0px 0px 20px;
+}
+
+.card2 {
+  margin: 155px 20px 0px 0px;
+}
+
+.team {
+  margin: 55px 0px 0px 0px;
+}
+
+.reliable {
+  margin: 0px 0px 0px 300px;
+}
+
+.reliable h1 span {
+  color: hsl(234, 12%, 34%);
+  margin: 0px 0px 5px 0px;
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  font-style: italic;
+}
+
+.reliable h1 {
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  font-style: italic;
+}
+
+@media screen and (max-width: 1000px) {
+  .tik {
+    flex-direction: column;
+    align-items: center;
+    padding: 0px 20px 0px 20px;
+  }
+  .reliable {
+    margin: 50px 0px 0px 0px;
+    padding: 0px 20px 0px 20px;
+  }
+  .card2 {
+    margin: 60px 0px 0px 0px;
+  }
+
+  .team {
+    margin: 30px 0px 0px 0px;
+  }
+
+  .Calculator {
+    margin: 30px 0px 0px 0px;
+  }
+}
